@@ -1,0 +1,12 @@
+{
+  "store": "TechMart - New Delhi",
+  "currency": "INR",
+  "sales": [
+    { "id": 101, "product": "Laptop", "category": "Electronics", "price": 55000, "quantity": 2 },
+    { "id": 102, "product": "Phone", "category": "Electronics", "price": 22000, "quantity": 4 },
+    { "id": 103, "product": "Headphones", "category": "Accessories", "price": 2500, "quantity": 10 },
+    { "id": 104, "product": "Keyboard", "category": "Accessories", "price": 1500, "quantity": 6 },
+    { "id": 105, "product": "Monitor", "category": "Electronics", "price": 12000, "quantity": 3 },
+    { "id": 106, "product": "Mouse", "category": "Accessories", "price": 800, "quantity": 8 }
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "name": "sales-report-generator",
+  "version": "1.0.0",
+  "description": "A CLI tool that reads sales data from a JSON file and generates a formatted terminal report.",
+  "main": "app.js",
+  "scripts": {
+    "start": "node app.js"
+  },
+  "keywords": [
+    "nodejs",
+    "cli",
+    "sales",
+    "report",
+    "javascript"
+  ],
+  "author": "Rishi Verma",
+  "license": "MIT"
+}
